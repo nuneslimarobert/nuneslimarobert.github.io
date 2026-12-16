@@ -2,10 +2,7 @@ body {
     background-color: #faf9f6;
     color: #292929;
     font-family: Georgia, "Times New Roman", serif;
-}
-
-body {
-    max-width: 900px;
+    max-width: 1200px;
     margin: 60px auto;
     padding: 0 25px;
 }
