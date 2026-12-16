@@ -9,3 +9,14 @@ body {
     margin: 60px auto;
     padding: 0 25px;
 }
+
+nav {
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+nav a {
+    color: #6b4937;
+    text-decoration: none;
+    margin-right: 20px;
+}
