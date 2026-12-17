@@ -1,0 +1,110 @@
+body {
+    background-color: #f7deff;
+    color: #292929;
+    font-family: Georgia, "Times New Roman", serif;
+    margin: 0;
+}
+
+nav {
+
+    background-color: #c9bbc9;
+    margin-bottom: 40px;
+       padding: 20px 0;
+
+}
+
+
+    nav a {
+    color: #2b2626;
+    text-decoration: none;
+    margin-right: 20px;
+    margin-left: 40px;
+    font-size: 18px;
+}
+
+.content-layout {
+    margin-left: 40px;
+    margin-right: 50px;
+    display: grid;
+    grid-template-columns: 250px 1fr 200px;
+    gap: 40px;
+    font-size: 20px;
+}
+
+.main-content {
+    grid-column: 2;
+    text-align: justify;
+
+}
+
+.maiin-content {
+    grid-column: 3;
+    text-align: justify;
+    border-left: 1px solid #ccc;
+    padding-left: 20px;
+}
+
+aside {
+    border-right: 1px solid #ccc;
+    padding-right: 20px;
+}
+
+aside p {
+    font-size: 14px;
+}
+
+aside img {
+    width: 200px;
+    height: auto;
+}
+
+/* Estrutura das seções do CV */
+.main-content > section {
+    margin-bottom: 45px;
+}
+
+/* Títulos das seções */
+.main-content > section > h2 {
+    font-size: 25px;
+    color: #463746;
+    border-bottom: 2px solid #c9bbc9;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+/* Cada entrada do currículo */
+.cv-entry {
+    margin-bottom: 28px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #ded3de;
+}
+
+/* Títulos e datas */
+.cv-entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 20px;
+}
+
+.cv-entry-header h3 {
+    margin: 0;
+    font-size: 19px;
+    line-height: 1.4;
+    color: #292929;
+}
+
+.cv-entry-header span {
+    font-size: 15px;
+    color: #716571;
+    white-space: nowrap;
+}
+
+/* Descrições */
+.cv-entry p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 8px 0;
+    color: #514b51;
+}
+
